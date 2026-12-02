@@ -1,0 +1,1949 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>保單管家</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="保單管家">
+<meta name="theme-color" content="#F8FAF9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#F8FAF9" media="(prefers-color-scheme: dark)">
+<meta name="description" content="個人及家庭保險保單管理，離線可用，資料只存於本機。">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235C847E'/%3E%3Cpath d='M32 11l16 5.4v13.2c0 10.6-6.6 18.7-16 22.4-9.4-3.7-16-11.8-16-22.4V16.4z' fill='%23ffffff'/%3E%3Cpath d='M23 32.6l6.4 6.4L42 25.8' fill='none' stroke='%230F8F83' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+/* ===== 設計基調 ===== */
+:root{
+  --bg:#F2F2F7;
+  --bg-elev:#FFFFFF;
+  --field:rgba(118,118,128,.10);
+  --field-strong:rgba(118,118,128,.16);
+  --text:#1C1C1E;
+  --text-2:#6E6E73;
+  --text-3:#8E8E93;
+  --line:rgba(60,60,67,.10);
+  --blue:#007AFF;
+  --red:#FF3B30;
+  --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.05);
+  --header-bg:rgba(242,242,247,.96);
+  --sheet-bg:#F7F7FA;
+  --card-r:18px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;background:var(--bg);}
+body{
+  margin:0;min-height:100vh;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang HK","PingFang TC","Helvetica Neue","Noto Sans TC",Arial,sans-serif;
+  font-size:16px;line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  -webkit-user-select:none;user-select:none;
+  overscroll-behavior-y:none;
+}
+html.lock,html.lock body{overflow:hidden;height:100%;}
+input,textarea,select,button{font-family:inherit;color:inherit;font-size:16px;}
+input,textarea{-webkit-user-select:text;user-select:text;}
+button{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation;}
+h1,h2,h3,p{margin:0;}
+svg{display:block;}
+.hidden{display:none !important;}
+
+/* ===== 頂部導覽（吸頂 + 安全區）===== */
+.app-header{
+  position:sticky;top:0;z-index:40;
+  padding:calc(env(safe-area-inset-top,0px) + 8px) 18px 10px;
+  background:var(--header-bg);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:.5px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:600px;margin:0 auto;}
+.header-titles{min-width:0;}
+.header-titles h1{font-size:23px;line-height:1.2;font-weight:700;letter-spacing:-.5px;}
+.header-titles p{font-size:12.5px;color:var(--text-3);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.brand-mark{
+  width:40px;height:40px;border-radius:12px;flex:none;
+  background:linear-gradient(160deg,#3A93FF,#0062E0);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 14px rgba(0,105,230,.28);
+}
+.brand-mark svg{width:21px;height:21px;fill:#fff;}
+
+/* ===== 主要內容 ===== */
+.main{padding:14px 18px calc(118px + env(safe-area-inset-bottom,0px));max-width:600px;margin:0 auto;}
+
+/* 儀表板 */
+.hero{
+  position:relative;overflow:hidden;border-radius:22px;padding:18px 20px 16px;color:#fff;
+  background:linear-gradient(135deg,#2E8BFF 0%,#0A6BE0 52%,#0052C4 100%);
+  box-shadow:0 12px 28px rgba(0,95,220,.24);
+}
+.hero::after{content:"";position:absolute;top:-80px;right:-56px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.34),rgba(255,255,255,0) 68%);}
+.hero::before{content:"";position:absolute;bottom:-70px;left:-40px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,0) 70%);}
+.hero-mark{position:absolute;right:12px;bottom:-14px;width:104px;height:104px;fill:none;stroke:rgba(255,255,255,.10);stroke-width:1.2;pointer-events:none;}
+.hero-label{font-size:13px;color:rgba(255,255,255,.82);letter-spacing:.2px;}
+.hero-value{display:block;margin-top:4px;font-size:clamp(28px,8.4vw,36px);line-height:1.12;font-weight:700;letter-spacing:-.8px;font-variant-numeric:tabular-nums;}
+.hero-hint.foreign{margin-top:3px;color:rgba(255,255,255,.82);font-weight:500;}
+.hero-hint.foreign:empty{display:none;}
+.hero-hint{display:block;font-size:11px;line-height:1.6;color:rgba(255,255,255,.68);margin-top:7px;max-width:92%;letter-spacing:0;}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;}
+.stat{background:var(--bg-elev);border-radius:16px;padding:13px 14px;box-shadow:var(--shadow);border:.5px solid var(--line);}
+.stat-k{display:block;font-size:12px;color:var(--text-3);letter-spacing:.2px;}
+.stat-v{display:flex;align-items:baseline;gap:3px;margin-top:5px;}
+.stat-num{font-size:24px;font-weight:700;letter-spacing:-.5px;font-variant-numeric:tabular-nums;color:var(--text);}
+.stat-unit{font-size:12px;color:var(--text-3);}
+.stat.alert .stat-num{color:var(--red);}
+.stat-sub{display:block;font-size:11px;color:var(--text-3);margin-top:2px;}
+
+/* 搜尋與篩選 */
+.filters{margin-top:16px;}
+.search-wrap{position:relative;}
+.search-wrap>svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:var(--text-3);fill:none;stroke-width:2;pointer-events:none;}
+.search-input{
+  width:100%;height:44px;border-radius:12px;border:1px solid transparent;
+  background:var(--field);padding:0 38px 0 36px;font-size:16px;color:var(--text);
+  -webkit-appearance:none;appearance:none;transition:background .18s,border-color .18s;
+}
+.search-input::placeholder{color:var(--text-3);}
+.search-input:focus{outline:none;background:var(--bg-elev);border-color:rgba(0,122,255,.5);}
+.clear-btn{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;display:none;align-items:center;justify-content:center;}
+.clear-btn.show{display:flex;}
+.clear-btn svg{width:16px;height:16px;fill:var(--text-3);}
+
+.segmented{display:flex;gap:2px;background:var(--field);border-radius:12px;padding:4px;height:44px;}
+.segmented button{
+  flex:1;min-width:0;height:36px;border-radius:9px;
+  font-size:13.5px;font-weight:500;color:var(--text-2);
+  transition:background .18s,color .18s,box-shadow .18s;
+  white-space:nowrap;
+}
+.segmented button.active{
+  background:var(--bg-elev);color:var(--text);font-weight:650;
+  box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 1px rgba(0,0,0,.06);
+}
+.segmented.in-form{margin-top:1px;}
+
+.chips{display:flex;gap:7px;overflow-x:auto;margin:12px -18px 0;padding:0 18px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+.chips::-webkit-scrollbar{display:none;}
+.chip{
+  flex:none;height:34px;padding:0 14px;border-radius:17px;
+  background:var(--field);color:var(--text-2);
+  font-size:13.5px;font-weight:500;white-space:nowrap;
+  transition:background .18s,color .18s,transform .12s;
+}
+.chip:active{transform:scale(.95);}
+.chip.active{background:var(--text);color:var(--bg);font-weight:600;}
+.chip.active[data-cat="medical"]{background:#0A78E8;color:#fff;}
+.chip.active[data-cat="critical"]{background:#8E3BC7;color:#fff;}
+.chip.active[data-cat="life"]{background:#1E8A3C;color:#fff;}
+.chip.active[data-cat="accident"]{background:#C27400;color:#fff;}
+.chip.active[data-cat="saving"]{background:#17879A;color:#fff;}
+.chip.active[data-cat="other"]{background:#6E6E73;color:#fff;}
+
+.filter-row{display:flex;align-items:center;gap:10px;margin-top:10px;}
+.select-wrap{position:relative;flex:1;min-width:0;}
+.select-wrap select{width:100%;height:44px;border:1px solid transparent;border-radius:12px;background:var(--field);padding:0 34px 0 13px;font-size:16px;-webkit-appearance:none;appearance:none;color:var(--text);}
+.select-wrap select:focus{outline:none;border-color:rgba(0,122,255,.5);}
+.select-wrap .chev{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:12px;height:12px;fill:none;stroke:var(--text-3);stroke-width:2.4;stroke-linecap:round;pointer-events:none;}
+.count{font-size:12.5px;color:var(--text-3);white-space:nowrap;}
+
+/* ===== 保單卡片 ===== */
+.list{margin-top:14px;}
+.group-label{font-size:12.5px;font-weight:600;color:var(--text-3);letter-spacing:.3px;padding:6px 4px 8px;}
+.card{
+  position:relative;
+  background:var(--bg-elev);border-radius:var(--card-r);padding:15px 16px 12px;
+  margin-bottom:11px;box-shadow:var(--shadow);border:.5px solid var(--line);
+  transition:opacity .2s ease,transform .18s ease;
+}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.tag{font-size:11.5px;font-weight:600;padding:3.5px 8px;border-radius:7px;line-height:1.4;white-space:nowrap;}
+.tag[data-cat="medical"]{color:#0A6CDB;background:rgba(10,132,255,.14);}
+.tag[data-cat="critical"]{color:#9B3FCC;background:rgba(175,82,222,.15);}
+.tag[data-cat="life"]{color:#1E8A3C;background:rgba(52,199,89,.16);}
+.tag[data-cat="accident"]{color:#B36A00;background:rgba(255,149,0,.18);}
+.tag[data-cat="saving"]{color:#17879A;background:rgba(48,176,199,.17);}
+.tag[data-cat="other"]{color:#6E6E73;background:rgba(142,142,147,.18);}
+.badge{font-size:11.5px;font-weight:600;padding:3.5px 8px;border-radius:7px;white-space:nowrap;color:var(--text-3);background:var(--field);}
+.badge.warn{color:#D70015;background:rgba(255,59,48,.14);}
+.badge.stamp{
+  color:#8E8E93;background:transparent;
+  border:1.5px solid rgba(142,142,147,.45);
+  letter-spacing:1.5px;transform:rotate(-3deg);
+  padding:2.5px 7px;
+}
+.card-title{font-size:16.5px;font-weight:650;letter-spacing:-.2px;margin-top:9px;line-height:1.35;word-break:break-word;}
+.card-sub{font-size:12.5px;color:var(--text-3);margin-top:2px;word-break:break-word;}
+.card-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin-top:11px;padding-top:11px;border-top:.5px solid var(--line);}
+.cell{display:flex;flex-direction:column;gap:1px;min-width:0;}
+.cell.wide{grid-column:1 / -1;}
+.cell-k{font-size:11px;color:var(--text-3);}
+.cell-v{font-size:13px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.card-note{display:flex;gap:6px;margin-top:9px;padding:8px 10px;background:var(--field);border-radius:9px;}
+.card-note .note-k{font-size:11px;color:var(--text-3);flex:none;line-height:1.6;}
+.card-note .note-v{font-size:12px;color:var(--text-2);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.card-due{display:flex;align-items:center;gap:6px;margin-top:10px;}
+.card-due svg{width:13px;height:13px;stroke:var(--text-3);fill:none;stroke-width:1.8;flex:none;}
+.card-due span{font-size:12.5px;color:var(--text-2);}
+.card-due.warn span{color:#D70015;font-weight:600;}
+.badge.paid{color:#12833C;background:rgba(52,199,89,.15);}
+.card-due.paid span{color:#12833C;font-weight:600;}
+.card-due.paid svg{stroke:#12833C;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px;flex-wrap:wrap;}
+.amount{display:flex;align-items:baseline;gap:2px;min-width:0;}
+.amount b{font-size:17.5px;font-weight:700;letter-spacing:-.3px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.amount span{font-size:11.5px;color:var(--text-3);white-space:nowrap;}
+.card-actions{display:flex;align-items:center;margin-left:auto;}
+.act-btn{height:44px;min-width:44px;padding:0 5px;font-size:13.5px;font-weight:500;color:var(--blue);border-radius:10px;}
+.act-btn.ghost{color:var(--text-2);}
+.act-btn.del{color:var(--red);}
+.act-btn:active{background:var(--field);}
+
+/* 已完成狀態 */
+.card.done{opacity:.72;}
+.card.done .tag{color:#8E8E93 !important;background:rgba(142,142,147,.16) !important;}
+.card.done .card-title{color:var(--text-2);}
+.card.done .amount b{color:var(--text-2);}
+
+/* 空狀態 */
+.empty{padding:46px 20px 96px;text-align:center;}
+.empty svg{width:62px;height:62px;margin:0 auto 14px;fill:none;stroke:var(--text-3);stroke-width:1.4;opacity:.55;}
+.empty h3{font-size:16px;font-weight:600;}
+.empty p{font-size:13px;color:var(--text-3);margin-top:6px;line-height:1.6;}
+.empty .btn-primary{margin-top:18px;max-width:200px;margin-left:auto;margin-right:auto;}
+
+/* 備份面板 */
+.panel{margin-top:18px;background:var(--bg-elev);border-radius:var(--card-r);padding:16px;box-shadow:var(--shadow);border:.5px solid var(--line);}
+.panel-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;}
+.panel-head h2{font-size:15px;font-weight:650;}
+.panel-head span{font-size:11.5px;color:var(--text-3);}
+.panel-desc{font-size:12.5px;color:var(--text-2);line-height:1.6;margin-top:6px;}
+.panel-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:13px;}
+.btn-soft{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  height:46px;border-radius:12px;background:var(--field);color:var(--blue);
+  font-size:14.5px;font-weight:600;transition:transform .12s,background .18s;
+}
+.btn-soft:active{transform:scale(.97);background:var(--field-strong);}
+.btn-soft svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.btn-primary{height:50px;border-radius:14px;background:var(--blue);color:#fff;font-size:16.5px;font-weight:600;width:100%;box-shadow:0 8px 18px rgba(0,110,230,.24);}
+.btn-primary:active{opacity:.86;}
+
+.foot{padding:20px 6px 4px;text-align:center;}
+.foot p{font-size:11.5px;color:var(--text-3);line-height:1.7;}
+
+/* ===== 懸浮新增 ===== */
+.fab{
+  position:fixed;z-index:60;
+  right:calc(20px + env(safe-area-inset-right,0px));
+  bottom:calc(22px + env(safe-area-inset-bottom,0px));
+  width:58px;height:58px;border-radius:50%;
+  background:linear-gradient(180deg,#2E8BFF,#0071E3);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 12px 26px rgba(0,110,230,.38),0 2px 6px rgba(0,0,0,.14);
+  transition:transform .18s cubic-bezier(.32,.72,0,1);
+}
+.fab:active{transform:scale(.9);}
+body.in-browser .fab{bottom:calc(84px + env(safe-area-inset-bottom,0px));}
+body.in-browser .sheet-body{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px));}
+body.in-browser .main{padding-bottom:calc(162px + env(safe-area-inset-bottom,0px));}
+.fab svg{width:26px;height:26px;stroke:#fff;stroke-width:2.4;stroke-linecap:round;fill:none;}
+
+/* ===== 底部抽屜 ===== */
+.overlay{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.42);opacity:0;pointer-events:none;transition:opacity .3s ease;}
+.overlay.show{opacity:1;pointer-events:auto;}
+.sheet{
+  position:fixed;left:50%;bottom:0;z-index:90;
+  width:100%;max-width:600px;height:90vh;height:90dvh;
+  display:flex;flex-direction:column;
+  background:var(--sheet-bg);
+  border-radius:22px 22px 0 0;
+  box-shadow:0 -10px 44px rgba(0,0,0,.22);
+  transform:translate(-50%,102%);
+  transition:transform .42s cubic-bezier(.32,.72,0,1),height .18s ease;
+  will-change:transform;
+}
+.sheet.open{transform:translate(-50%,0);}
+.sheet-grab{width:38px;height:5px;border-radius:3px;background:var(--field-strong);margin:8px auto 2px;flex:none;}
+.sheet-head{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:6px 14px 8px;flex:none;border-bottom:.5px solid var(--line);
+}
+.sheet-title{font-size:16px;font-weight:650;letter-spacing:-.2px;}
+.txt-btn{height:44px;min-width:56px;padding:0 8px;font-size:16px;color:var(--blue);border-radius:10px;}
+.txt-btn:active{background:var(--field);}
+.txt-btn.muted{color:var(--text-2);}
+.txt-btn.strong{font-weight:600;}
+.sheet-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:16px 18px calc(26px + env(safe-area-inset-bottom,0px));}
+
+.switch-row{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-top:9px;padding:0 0 0 2px;min-height:40px;
+}
+.switch-txt{flex:1;font-size:13.5px;color:var(--text-2);line-height:1.4;}
+.switch{position:relative;flex:none;width:50px;height:31px;display:block;}
+.switch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;z-index:2;cursor:pointer;}
+.slider{position:absolute;inset:0;border-radius:16px;background:rgba(120,120,128,.22);transition:background .22s ease;}
+.slider::after{
+  content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;
+  background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.18),0 0 1px rgba(0,0,0,.1);
+  transition:transform .22s cubic-bezier(.32,.72,0,1);
+}
+.switch input:checked + .slider{background:#34C759;}
+.switch input:checked + .slider::after{transform:translateX(19px);}
+.switch input:focus-visible + .slider{box-shadow:0 0 0 3px rgba(0,122,255,.28);}
+.field.date-off #f-date{display:none;}
+.field.date-off .err{display:none !important;}
+/* 表單 */
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:15px;min-width:0;}
+.lbl{font-size:12.5px;font-weight:600;color:var(--text-2);letter-spacing:.2px;}
+.req{color:var(--red);margin-left:2px;}
+.input{
+  width:100%;height:46px;border-radius:12px;border:1px solid transparent;
+  background:var(--field);padding:0 13px;font-size:16px;color:var(--text);
+  -webkit-appearance:none;appearance:none;
+  transition:border-color .18s,background .18s,box-shadow .18s;
+}
+.input::placeholder{color:var(--text-3);}
+.input:focus{outline:none;border-color:rgba(0,122,255,.65);background:var(--bg-elev);box-shadow:0 0 0 3px rgba(0,122,255,.10);}
+textarea.input{height:auto;min-height:84px;padding:11px 13px;line-height:1.5;resize:none;}
+input[type="date"]{text-align:left;}
+input[type="date"]::-webkit-date-and-time-value{text-align:left;}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0;}
+.select-wrap .input{padding-right:34px;}
+.input-wrap{position:relative;}
+.input-wrap .prefix{position:absolute;left:13px;top:50%;transform:translateY(-50%);font-size:16px;color:var(--text-3);pointer-events:none;}
+.input-wrap .input{padding-left:46px;}
+.money .cur-sel{
+  position:absolute;left:0;top:0;height:46px;width:78px;z-index:2;
+  -webkit-appearance:none;appearance:none;border:0;background:transparent;
+  font-family:inherit;font-size:16px;font-weight:500;color:var(--text);
+  padding:0 22px 0 13px;text-align:left;
+}
+.money .cur-chev{position:absolute;left:52px;top:50%;transform:translateY(-50%);width:10px;height:10px;fill:none;stroke:var(--text-3);stroke-width:1.8;pointer-events:none;}
+.money .input{padding-left:80px;}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:11px;}
+.row2 .field{margin-bottom:15px;}
+.err{display:none;font-size:12px;color:var(--red);line-height:1.4;}
+.field.invalid .input{border-color:var(--red);background:rgba(255,59,48,.06);}
+.field.invalid .input:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(255,59,48,.12);background:var(--bg-elev);}
+.field.invalid .err{display:block;}
+.field-hint{font-size:11.5px;color:var(--text-3);line-height:1.5;}
+.quick{display:flex;gap:7px;flex-wrap:wrap;margin-top:1px;}
+.quick-chip{height:32px;padding:0 12px;border-radius:16px;background:var(--field);color:var(--text-2);font-size:13px;font-weight:500;}
+.quick-chip:active{background:var(--field-strong);}
+.danger-link{
+  width:100%;height:48px;margin-top:14px;
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  font-size:15.5px;font-weight:500;color:var(--red);
+  background:rgba(255,59,48,.08);border-radius:14px;
+  -webkit-tap-highlight-color:transparent;
+}
+.danger-link svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.danger-link:active{background:rgba(255,59,48,.16);}
+.form-tip{display:flex;gap:6px;align-items:flex-start;font-size:11.5px;color:var(--text-3);line-height:1.6;padding:0 2px 4px;}
+.form-tip svg{width:13px;height:13px;flex:none;margin-top:2px;stroke:var(--text-3);fill:none;stroke-width:1.8;}
+
+/* ===== 對話框 ===== */
+.dialog-wrap{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;padding:32px;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .22s ease;}
+.dialog-wrap.show{opacity:1;pointer-events:auto;}
+.dialog{
+  width:100%;max-width:290px;border-radius:16px;overflow:hidden;background:var(--bg-elev);
+  box-shadow:0 20px 60px rgba(0,0,0,.28);
+  transform:scale(.94);transition:transform .24s cubic-bezier(.32,.72,0,1);
+}
+.dialog-wrap.show .dialog{transform:scale(1);}
+.dialog-body{padding:19px 18px 16px;text-align:center;}
+.dialog h3{font-size:16.5px;font-weight:650;line-height:1.35;}
+.dialog p{font-size:13px;color:var(--text-2);line-height:1.6;margin-top:7px;}
+.dialog-actions{display:grid;grid-template-columns:1fr 1fr;border-top:.5px solid var(--line);}
+.dialog-actions button{height:47px;font-size:16px;color:var(--blue);}
+.dialog-actions button:active{background:var(--field);}
+.dialog-actions button+button{border-left:.5px solid var(--line);}
+.dialog-actions .danger{color:var(--red);font-weight:600;}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 14px);
+  transform:translate(-50%,-16px);z-index:130;
+  max-width:78vw;padding:10px 16px;border-radius:14px;
+  background:rgba(28,28,30,.92);color:#fff;font-size:13.5px;line-height:1.4;text-align:center;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (min-width:600px){
+  .main{padding-left:24px;padding-right:24px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+}
+
+/* ================= 貓咪主題 · 低飽和湖水綠（莫蘭迪） ================= */
+:root{
+  --bg:#F8FAF9;--bg-elev:#FFFFFF;--field:#F2F6F5;--field-strong:#E3ECE9;
+  --text:#22302E;--text-2:#5E706D;--text-3:#8A9C99;
+  --line:rgba(95,135,129,.12);--blue:#4E7B75;--red:#C0555F;
+  --shadow:0 2px 10px rgba(70,105,100,.05),0 1px 2px rgba(70,105,100,.04);
+  --sheet-bg:#FFFFFF;--card-r:20px;--header-bg:transparent;
+}
+html{background:#F8FAF9;}
+body{
+  background:
+    radial-gradient(900px 420px at 6% -10%,#FFFFFF 0%,rgba(255,255,255,0) 62%),
+    radial-gradient(760px 420px at 100% -4%,#F1F6F4 0%,rgba(241,246,244,0) 64%),
+    #F8FAF9;
+  background-attachment:fixed;
+}
+.main{padding:calc(12px + env(safe-area-inset-top,0px)) 14px calc(134px + env(safe-area-inset-bottom,0px));max-width:540px;}
+body.in-browser .main{padding-bottom:calc(180px + env(safe-area-inset-bottom,0px));}
+
+/* hero */
+.hero{
+  border-radius:22px;padding:13px 15px 11px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 100 100'%3E%3Cg fill='%23ffffff' fill-opacity='.05'%3E%3Cellipse cx='50' cy='70' rx='21' ry='16'/%3E%3Cellipse cx='25' cy='49' rx='8' ry='10'/%3E%3Cellipse cx='41' cy='37' rx='7.5' ry='9.5'/%3E%3Cellipse cx='59' cy='37' rx='7.5' ry='9.5'/%3E%3Cellipse cx='75' cy='49' rx='8' ry='10'/%3E%3C/g%3E%3C/svg%3E") 8px 6px/76px 76px repeat,
+    linear-gradient(158deg,#769E98 0%,#5C847E 46%,#688F89 100%);
+  box-shadow:0 6px 18px rgba(70,105,100,.12);
+}
+.hero::after{top:-96px;right:-74px;width:230px;height:230px;background:radial-gradient(circle,rgba(255,255,255,.14),rgba(255,255,255,0) 70%);}
+.hero::before{bottom:-92px;left:-52px;width:180px;height:180px;background:radial-gradient(circle,rgba(255,255,255,.08),rgba(255,255,255,0) 70%);}
+.hero-row{display:flex;align-items:flex-start;justify-content:space-between;gap:4px;position:relative;z-index:2;}
+.hero-text{min-width:0;}
+.hero .brand{display:flex;align-items:center;gap:5px;font-size:10.5px;font-weight:800;letter-spacing:1.1px;color:#E2EDEA;}
+.hero .brand svg{width:11px;height:11px;flex:none;}
+.hero h1{margin:5px 0 0;font-size:23px;line-height:1.2;font-weight:800;letter-spacing:.4px;color:#FFFFFF;}
+.hero-sub{margin-top:4px;font-size:11.5px;font-weight:600;color:#DDEAE7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.mascot-wrap{flex:none;width:82px;margin:-8px 0 -3px 2px;}
+.mascot{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px rgba(40,70,66,.14));}
+.speech{position:relative;z-index:2;display:flex;align-items:flex-start;gap:6px;margin-top:9px;padding:7px 11px;border-radius:12px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.18);}
+.speech svg{width:12px;height:12px;flex:none;margin-top:1.5px;opacity:.9;}
+.speech span{font-size:12px;line-height:1.45;font-weight:600;color:#F4F9F7;}
+
+/* 年繳總保費 */
+.total{margin-top:10px;padding:13px 15px 12px;background:#fff;border-radius:20px;border:1px solid rgba(95,135,129,.08);box-shadow:var(--shadow);}
+.total-k{display:block;font-size:11.5px;font-weight:800;color:#6B918B;letter-spacing:.5px;}
+.total-v{display:block;margin-top:2px;font-size:32px;line-height:1.14;font-weight:900;letter-spacing:-.8px;color:#3F6A64;font-variant-numeric:tabular-nums;word-break:break-word;}
+.total-f{display:block;margin-top:4px;font-size:11.5px;font-weight:700;color:#7A8D8A;line-height:1.5;}
+.total-f:empty{display:none;}
+.total-n{display:block;margin-top:6px;font-size:10px;font-weight:600;color:#A3B2AF;line-height:1.55;}
+
+/* 統計磚 */
+.stats{gap:9px;margin-top:10px;}
+.stat{padding:11px 13px 10px;border-radius:18px;background:#F5F9F8;border:1px solid rgba(95,135,129,.08);box-shadow:none;}
+.stat-k{font-size:11px;font-weight:800;color:#7A8D8A;letter-spacing:.3px;}
+.stat-v{margin-top:4px;gap:2px;}
+.stat-num{font-size:25px;font-weight:900;color:#22302E;}
+.stat-unit{font-size:11px;font-weight:700;color:#93A5A2;}
+.stat-sub{font-size:10.5px;font-weight:600;color:#93A5A2;margin-top:3px;}
+.stat.alert{background:#FAF6F2;border-color:rgba(160,110,80,.16);}
+.stat.alert .stat-num{color:#96603F;}
+
+/* 篩選 */
+.filters{margin-top:12px;}
+.search-input{height:44px;border-radius:14px;background:#fff;border:1px solid rgba(95,135,129,.10);box-shadow:0 1px 4px rgba(70,105,100,.04);}
+.search-input:focus{border-color:rgba(95,135,129,.42);box-shadow:0 0 0 3px rgba(95,135,129,.10);}
+.segmented{background:#EEF4F2;border-radius:14px;height:42px;padding:4px;}
+.segmented button{height:34px;border-radius:11px;font-size:13px;font-weight:700;color:#7A8D8A;}
+.segmented button.active{background:#fff;color:#3F6A64;box-shadow:0 1px 4px rgba(70,105,100,.10);}
+.chips{margin:11px -14px 0;padding:0 14px 2px;}
+.chip{height:33px;border-radius:17px;background:#EEF4F2;color:#6C807D;font-size:13px;font-weight:700;}
+.chip.active,.chip.active[data-cat]{background:#5C847E;color:#fff;}
+.select-wrap select{border-radius:14px;background:#fff;border:1px solid rgba(95,135,129,.10);box-shadow:0 1px 4px rgba(70,105,100,.04);}
+.select-wrap select:focus{border-color:rgba(95,135,129,.42);box-shadow:0 0 0 3px rgba(95,135,129,.10);}
+.count{color:#93A5A2;font-weight:600;}
+
+/* 卡片 */
+.list{margin-top:12px;}
+.group-label{font-size:12px;font-weight:800;color:#93A5A2;letter-spacing:.4px;padding:4px 4px 7px;}
+.card{border-radius:20px;padding:14px 15px 11px;margin-bottom:10px;border:1px solid rgba(95,135,129,.08);box-shadow:var(--shadow);}
+.tag{border-radius:8px;font-size:11px;font-weight:800;padding:3.5px 8px;}
+.tag[data-cat="medical"]{color:#4E7B75;background:#E4EDEB;}
+.tag[data-cat="critical"]{color:#8E5A72;background:#F2E7EC;}
+.tag[data-cat="life"]{color:#4F7A5C;background:#E7EFE9;}
+.tag[data-cat="accident"]{color:#8A6B4A;background:#F2EAE1;}
+.tag[data-cat="saving"]{color:#4E6B85;background:#E6ECF2;}
+.tag[data-cat="other"]{color:#68716F;background:#EDF1F0;}
+.badge{border-radius:8px;font-size:11px;font-weight:700;color:#7A8D8A;background:#EFF4F3;}
+.badge.warn{color:#96593B;background:#F6EAE2;}
+.badge.paid{color:#4F7A5C;background:#E7EFE9;}
+.badge.stamp{color:#93A5A2;border-color:rgba(147,165,162,.45);background:transparent;}
+.card-title{font-size:16px;font-weight:800;letter-spacing:-.1px;margin-top:8px;}
+.card-sub{font-size:12px;color:#8A9C99;font-weight:600;}
+.card-grid{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(95,135,129,.18);}
+.cell-k{font-size:10.5px;color:#93A5A2;font-weight:700;}
+.cell-v{font-size:13px;font-weight:600;color:#22302E;}
+.card-note{background:#F5F9F8;border-radius:11px;}
+.card-note .note-k{color:#93A5A2;font-weight:700;}
+.card-note .note-v{color:#5E706D;}
+.card-due span{font-size:12px;font-weight:600;color:#6C807D;}
+.card-due.warn span{color:#96593B;}
+.card-due.paid span{color:#4F7A5C;}
+.card-due.paid svg{stroke:#4F7A5C;}
+.amount b{font-size:18px;font-weight:900;color:#22302E;}
+.amount span{font-size:11px;font-weight:700;color:#93A5A2;}
+.card-actions{justify-content:flex-end;gap:2px;}
+.act-btn{color:#4E7B75;font-weight:700;}
+.act-btn.ghost{color:#7A8D8A;}
+.act-btn.del{color:#C0555F;}
+.act-btn:active{background:#F2F6F5;}
+
+/* 備份面板 */
+.panel{margin-top:16px;border-radius:20px;border:1px solid rgba(95,135,129,.08);box-shadow:var(--shadow);}
+.panel-head h2{font-size:14.5px;font-weight:800;color:#22302E;}
+.panel-desc{color:#7A8D8A;}
+.btn-soft{border-radius:13px;background:#F2F6F5;color:#4E7B75;font-weight:700;}
+.foot p{color:#A3B2AF;}
+
+/* 空狀態 */
+.empty{padding:22px 20px 38px;}
+.empty .sleepy{display:block;width:172px;max-width:72%;height:auto;margin:0 auto 8px;fill:none;stroke:none;opacity:1;}
+.empty h3{font-size:15.5px;font-weight:800;color:#22302E;}
+.empty p{font-size:12.5px;color:#8A9C99;line-height:1.7;}
+.empty .btn-primary{max-width:210px;border-radius:15px;}
+
+/* 抽屜／表單 */
+.sheet{border-radius:26px 26px 0 0;box-shadow:0 -10px 34px rgba(40,70,66,.14);}
+.sheet-grab{background:#E3ECE9;}
+.sheet-head{border-bottom:1px solid rgba(95,135,129,.10);padding:6px 12px 8px;}
+.sheet-title{font-weight:800;color:#22302E;}
+.txt-btn{color:#4E7B75;font-weight:700;}
+.txt-btn.muted{color:#7A8D8A;}
+.lbl{font-size:12px;font-weight:800;color:#7A8D8A;}
+.input{border-radius:13px;background:#F5F9F8;}
+.input:focus{border-color:rgba(95,135,129,.45);background:#fff;box-shadow:0 0 0 3px rgba(95,135,129,.10);}
+.field.invalid .input{border-color:#C0555F;background:#FBF3F4;}
+.field.invalid .err{color:#C0555F;}
+.err{color:#C0555F;}
+.req{color:#C0555F;}
+.switch input:checked + .slider{background:#6E9691;}
+.switch input:focus-visible + .slider{box-shadow:0 0 0 3px rgba(95,135,129,.20);}
+.quick-chip{background:#EEF4F2;color:#6C807D;font-weight:700;border-radius:16px;}
+.money .cur-sel{border-radius:13px;color:#4E7B75;font-weight:700;}
+.danger-link{background:#FBF3F4;color:#C0555F;font-weight:700;border-radius:14px;}
+.btn-primary{background:#5C847E;border-radius:15px;font-weight:800;box-shadow:0 4px 12px rgba(70,105,100,.16);}
+.dialog{border-radius:20px;}
+.dialog-actions button{color:#4E7B75;font-weight:600;}
+.dialog-actions .danger{color:#C0555F;}
+.toast{background:rgba(34,48,46,.92);}
+
+/* 懸浮新增 */
+.fab{
+  width:auto;height:54px;border-radius:27px;padding:0 20px 0 15px;gap:7px;
+  right:calc(16px + env(safe-area-inset-right,0px));
+  background:#5C847E;
+  box-shadow:0 6px 18px rgba(70,105,100,.20),0 1px 3px rgba(0,0,0,.06);
+}
+.fab svg{width:21px;height:21px;stroke:none;fill:#fff;stroke-width:0;}
+.fab .fab-lbl{font-size:14.5px;font-weight:800;color:#fff;letter-spacing:.4px;white-space:nowrap;}
+.fab:active{transform:scale(.96);background:#527871;}
+</style>
+</head>
+<body>
+
+<!-- ===== 頂部：貓咪 + 概覽 ===== -->
+<main class="main">
+
+  <section class="hero" aria-label="保單概覽">
+    <div class="hero-row">
+      <div class="hero-text">
+        <div class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#FBD8F2"><ellipse cx="50" cy="68" rx="27" ry="22"/><ellipse cx="20" cy="42" rx="11" ry="14"/><ellipse cx="40" cy="27" rx="10" ry="13"/><ellipse cx="60" cy="27" rx="10" ry="13"/><ellipse cx="80" cy="42" rx="11" ry="14"/></g></svg>保單管家 · 香港保險</div>
+        <h1>保單總覽</h1>
+        <div class="hero-sub" id="headerSub">共 0 張保單 · 資料存於本機</div>
+      </div>
+      <div class="mascot-wrap"><svg class="mascot" viewBox="0 0 150 122" aria-hidden="true">
+          <defs>
+            <linearGradient id="furGrad" x1=".25" y1="0" x2=".75" y2="1">
+              <stop offset="0%" stop-color="#FAEBD3"/><stop offset="52%" stop-color="#EDD2A6"/><stop offset="100%" stop-color="#DCBB88"/>
+            </linearGradient>
+            <linearGradient id="furLight" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FFF8E9"/><stop offset="100%" stop-color="#FBE8C8"/>
+            </linearGradient>
+            <linearGradient id="coinGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F7E6BF"/><stop offset="100%" stop-color="#D9B369"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="78" cy="117" rx="45" ry="4.6" fill="rgba(70,25,95,.18)"/>
+          <path d="M118 105c15 1 21-11 14-21" fill="none" stroke="url(#furGrad)" stroke-width="9" stroke-linecap="round"/>
+          <path d="M40 110c0-19 17-30 38-30s38 11 38 30z" fill="url(#furGrad)" stroke="#D69C4E" stroke-width="2.2" stroke-linejoin="round"/>
+          <ellipse cx="78" cy="101" rx="19" ry="12" fill="url(#furLight)" opacity=".85"/>
+          <ellipse cx="57" cy="102" rx="10.5" ry="8" fill="url(#furLight)" stroke="#DDA95C" stroke-width="2"/>
+          <ellipse cx="99" cy="102" rx="10.5" ry="8" fill="url(#furLight)" stroke="#DDA95C" stroke-width="2"/>
+          <circle cx="78" cy="96" r="14" fill="url(#coinGrad)" stroke="#C98A16" stroke-width="2"/>
+          <circle cx="78" cy="96" r="10" fill="none" stroke="#B87C12" stroke-width="1" opacity=".5"/>
+          <text x="78" y="100.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A4F05" font-family="Georgia,serif">$</text>
+          <path d="M47 33 40 6l29 18z" fill="url(#furGrad)" stroke="#D69C4E" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M50 28 46 14l15 9z" fill="#F5A9C0"/>
+          <path d="M109 33 116 6 87 24z" fill="url(#furGrad)" stroke="#D69C4E" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M106 28 110 14l-15 9z" fill="#F5A9C0"/>
+          <ellipse cx="78" cy="57" rx="40" ry="33" fill="url(#furGrad)" stroke="#D69C4E" stroke-width="2.2"/>
+          <path d="M78 28v10M68 31l3 9M88 31l-3 9" stroke="#C98B3E" stroke-width="3.2" stroke-linecap="round" opacity=".85"/>
+          <ellipse cx="63" cy="57" rx="6.2" ry="7.6" fill="#3B2A1A"/><circle cx="65.2" cy="54" r="2.2" fill="#fff"/>
+          <ellipse cx="93" cy="57" rx="6.2" ry="7.6" fill="#3B2A1A"/><circle cx="95.2" cy="54" r="2.2" fill="#fff"/>
+          <ellipse cx="48" cy="68" rx="7" ry="4.4" fill="#F7A8C0" opacity=".55"/>
+          <ellipse cx="108" cy="68" rx="7" ry="4.4" fill="#F7A8C0" opacity=".55"/>
+          <path d="M78 66l-4.6 3.4h9.2z" fill="#EF7C9A"/>
+          <path d="M78 69.4v3.2M78 72.6q-4.6 4-8.6.4M78 72.6q4.6 4 8.6.4" fill="none" stroke="#4A3218" stroke-width="1.9" stroke-linecap="round"/>
+          <path d="M46 61H33M46 67l-12 4M110 61h13M110 67l12 4" stroke="#E7C99A" stroke-width="2.2" stroke-linecap="round"/>
+        </svg></div>
+    </div>
+    <div class="speech"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#FBD8F2"><ellipse cx="50" cy="68" rx="27" ry="22"/><ellipse cx="20" cy="42" rx="11" ry="14"/><ellipse cx="40" cy="27" rx="10" ry="13"/><ellipse cx="60" cy="27" rx="10" ry="13"/><ellipse cx="80" cy="42" rx="11" ry="14"/></g></svg><span id="speech">喵～今日都幫你睇住啲保單！</span></div>
+  </section>
+
+  <!-- 年繳總保費 -->
+  <section class="total" aria-label="預估年繳總保費">
+    <span class="total-k">預估年繳總保費</span>
+    <strong class="total-v" id="statAnnual">HK$0</strong>
+    <span class="total-f" id="statForeign"></span>
+    <span class="total-n">只計「保障中」保單 · 月繳 ×12・季繳 ×4・半年繳 ×2・躉繳不計入</span>
+  </section>
+
+  <div class="stats">
+    <div class="stat">
+      <span class="stat-k">有效保單</span>
+      <span class="stat-v"><span class="stat-num" id="statCount">0</span><span class="stat-unit">張</span></span>
+      <span class="stat-sub" id="statCountSub">目前保障中的保單</span>
+    </div>
+    <div class="stat" id="statSoonCard">
+      <span class="stat-k">30 天內到期繳費</span>
+      <span class="stat-v"><span class="stat-num" id="statSoon">0</span><span class="stat-unit">張</span></span>
+      <span class="stat-sub" id="statSoonSub">未來 30 天內</span>
+    </div>
+  </div>
+
+  <!-- ===== 搜尋與篩選 ===== -->
+  <section class="filters" aria-label="搜尋與篩選">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4" stroke-linecap="round"/></svg>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜尋保單、公司、保單號、受保人" autocomplete="off" enterkeyhint="search">
+      <button class="clear-btn" id="clearSearch" type="button" aria-label="清除搜尋">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm3.5 12.1-1.4 1.4L12 13.4l-2.1 2.1-1.4-1.4L10.6 12 8.5 9.9l1.4-1.4L12 10.6l2.1-2.1 1.4 1.4L13.4 12z"/></svg>
+      </button>
+    </div>
+
+    <div class="segmented" id="statusFilter" role="tablist" aria-label="保單狀態篩選" style="margin-top:12px;">
+      <button type="button" class="active" data-status="active" role="tab" aria-selected="true">保障中</button>
+      <button type="button" data-status="all" role="tab" aria-selected="false">全部</button>
+      <button type="button" data-status="done" role="tab" aria-selected="false">已完成</button>
+    </div>
+
+    <div class="chips" id="catChips" role="tablist" aria-label="險種類別">
+      <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部險種</button>
+      <button class="chip" data-cat="medical" role="tab" aria-selected="false">醫療保險</button>
+      <button class="chip" data-cat="critical" role="tab" aria-selected="false">危疾保險</button>
+      <button class="chip" data-cat="life" role="tab" aria-selected="false">人壽保險</button>
+      <button class="chip" data-cat="accident" role="tab" aria-selected="false">意外保險</button>
+      <button class="chip" data-cat="saving" role="tab" aria-selected="false">儲蓄/年金</button>
+      <button class="chip" data-cat="other" role="tab" aria-selected="false">其他</button>
+    </div>
+
+    <div class="filter-row">
+      <div class="select-wrap">
+        <select id="insuredFilter" aria-label="依受保人篩選">
+          <option value="all">所有受保人</option>
+        </select>
+        <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8"/></svg>
+      </div>
+      <span class="count" id="listCount">共 0 張</span>
+    </div>
+  </section>
+
+  <!-- ===== 保單列表 ===== -->
+  <section class="list" id="list" aria-live="polite"></section>
+
+  <!-- ===== 資料備份 ===== -->
+  <section class="panel">
+    <div class="panel-head">
+      <h2>資料備份</h2>
+      <span>JSON 格式</span>
+    </div>
+    <p class="panel-desc">匯出後可在「檔案」App 存到 iCloud Drive；換手機或重裝 App 時，再匯入即可還原。</p>
+    <div class="panel-actions">
+      <button class="btn-soft" id="exportBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+        匯出備份
+      </button>
+      <button class="btn-soft" id="importBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4"/><path d="m7.5 8.5 4.5-4.5 4.5 4.5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+        匯入還原
+      </button>
+    </div>
+    <input type="file" id="fileInput" accept="application/json,.json" hidden>
+  </section>
+
+  <footer class="foot">
+    <p>所有資料只儲存在這部裝置的瀏覽器內，不會上傳到任何伺服器。</p>
+    <p>建議每季匯出一次備份，並保留在 iCloud Drive。</p>
+  </footer>
+</main>
+
+<!-- ===== 懸浮新增按鈕 ===== -->
+<button class="fab" id="addBtn" type="button" aria-label="新增保單">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#fff"><ellipse cx="50" cy="68" rx="27" ry="22"/><ellipse cx="20" cy="42" rx="11" ry="14"/><ellipse cx="40" cy="27" rx="10" ry="13"/><ellipse cx="60" cy="27" rx="10" ry="13"/><ellipse cx="80" cy="42" rx="11" ry="14"/></g></svg>
+  <span class="fab-lbl">新增保單</span>
+</button>
+
+<!-- ===== 底部抽屜：新增／編輯 ===== -->
+<div class="overlay" id="overlay"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+  <div class="sheet-grab" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button class="txt-btn muted" id="sheetCancel" type="button">取消</button>
+    <h2 class="sheet-title" id="sheetTitle">新增保單</h2>
+    <button class="txt-btn strong" id="sheetSave" type="submit" form="policyForm">儲存</button>
+  </div>
+
+  <form class="sheet-body" id="policyForm" novalidate autocomplete="off">
+    <div class="field" data-field="status">
+      <span class="lbl">保單狀態</span>
+      <div class="segmented in-form" id="statusSeg" role="group" aria-label="保單狀態">
+        <button type="button" data-status="active" class="active" aria-pressed="true">保障中</button>
+        <button type="button" data-status="done" aria-pressed="false">已完成</button>
+      </div>
+      <input type="hidden" id="f-status" name="status" value="active">
+      <span class="field-hint">「已完成」適用於已供滿／已期滿的保單，不會計入統計。</span>
+    </div>
+
+    <div class="field" data-field="company">
+      <label class="lbl" for="f-company">保險公司<span class="req">*</span></label>
+      <div class="select-wrap" id="companyWrap">
+        <select class="input" id="f-company" name="company"></select>
+        <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8"/></svg>
+      </div>
+      <input class="input hidden" id="f-companyCustom" type="text" placeholder="輸入保險公司名稱" maxlength="40">
+      <span class="err">請選擇或輸入保險公司</span>
+    </div>
+
+    <div class="field" data-field="name">
+      <label class="lbl" for="f-product">保單名稱<span class="req">*</span></label>
+      <div class="select-wrap" id="productWrap">
+        <select class="input" id="f-product" name="product"></select>
+        <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8"/></svg>
+      </div>
+      <input class="input hidden" id="f-name" type="text" placeholder="輸入保單名稱" maxlength="60">
+      <span class="err">請選擇或輸入保單名稱</span>
+    </div>
+
+    <div class="row2">
+      <div class="field" data-field="policyNo">
+        <label class="lbl" for="f-policyNo">保單號碼</label>
+        <input class="input" id="f-policyNo" name="policyNo" type="text" placeholder="選填" maxlength="40" autocapitalize="characters">
+        <span class="err"></span>
+      </div>
+      <div class="field" data-field="category">
+        <label class="lbl" for="f-category">險種類別<span class="req">*</span></label>
+        <div class="select-wrap">
+          <select class="input" id="f-category" name="category">
+            <option value="medical">醫療保險</option>
+            <option value="critical">危疾保險</option>
+            <option value="life">人壽保險</option>
+            <option value="accident">意外保險</option>
+            <option value="saving">儲蓄/年金</option>
+            <option value="other">其他</option>
+          </select>
+          <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8"/></svg>
+        </div>
+        <span class="err"></span>
+      </div>
+    </div>
+
+    <div class="field" data-field="insured">
+      <label class="lbl" for="f-insured">受保人<span class="req">*</span></label>
+      <input class="input" id="f-insured" name="insured" type="text" placeholder="例：本人" maxlength="20">
+      <div class="quick" id="insuredQuick">
+        <button class="quick-chip" type="button" data-insured="本人">本人</button>
+        <button class="quick-chip" type="button" data-insured="配偶">配偶</button>
+        <button class="quick-chip" type="button" data-insured="子女">子女</button>
+        <button class="quick-chip" type="button" data-insured="父母">父母</button>
+      </div>
+      <span class="err">請輸入受保人</span>
+    </div>
+
+    <div class="row2">
+      <div class="field" data-field="beneficiary">
+        <label class="lbl" for="f-beneficiary">受益人</label>
+        <input class="input" id="f-beneficiary" name="beneficiary" type="text" placeholder="選填" maxlength="40">
+        <span class="err"></span>
+      </div>
+      <div class="field" data-field="coverage">
+        <label class="lbl" for="f-coverage">保額 / 保障上限</label>
+        <input class="input" id="f-coverage" name="coverage" type="text" placeholder="HK$ 1,000,000" maxlength="40">
+        <span class="err"></span>
+      </div>
+    </div>
+
+    <div class="field" data-field="nextPaymentDate">
+      <label class="lbl" for="f-date">下次繳費日期<span class="req" id="dateReq">*</span></label>
+      <input class="input" id="f-date" name="nextPaymentDate" type="date">
+      <div class="switch-row">
+        <label class="switch-txt" for="f-paidOff">一筆付清／已供滿，無下次繳費</label>
+        <label class="switch">
+          <input type="checkbox" id="f-paidOff" name="paidOff">
+          <span class="slider" aria-hidden="true"></span>
+        </label>
+      </div>
+      <span class="err">請選擇下次繳費日期</span>
+    </div>
+
+    <div class="row2">
+      <div class="field" data-field="premium">
+        <label class="lbl" for="f-premium">每期保費<span class="req">*</span></label>
+        <div class="input-wrap money">
+          <select class="cur-sel" id="f-currency" name="currency" aria-label="保費貨幣">
+            <option value="HKD">HK$</option>
+            <option value="USD">US$</option>
+            <option value="CNY">¥</option>
+            <option value="__custom">其他</option>
+          </select>
+          <svg class="cur-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8"/></svg>
+          <input class="input" id="f-premium" name="premium" type="number" inputmode="decimal" step="0.01" min="0" placeholder="0">
+        </div>
+        <span class="err">請輸入保費金額</span>
+      </div>
+      <div class="field" data-field="cycle">
+        <label class="lbl" for="f-cycle">繳費週期</label>
+        <div class="select-wrap">
+          <select class="input" id="f-cycle" name="cycle">
+            <option value="年繳">年繳</option>
+            <option value="半年繳">半年繳</option>
+            <option value="季繳">季繳</option>
+            <option value="月繳">月繳</option>
+            <option value="躉繳">躉繳</option>
+          </select>
+          <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8"/></svg>
+        </div>
+        <span class="err"></span>
+      </div>
+    </div>
+
+    <div class="field hidden" data-field="currency" id="currencyField">
+      <label class="lbl" for="f-currencyCustom">貨幣名稱<span class="req">*</span></label>
+      <input class="input" id="f-currencyCustom" type="text" placeholder="例：GBP 英鎊、AUD 澳元" maxlength="12">
+      <span class="err">請輸入貨幣名稱</span>
+    </div>
+
+    <div class="field" data-field="notes">
+      <label class="lbl" for="f-notes">備註</label>
+      <textarea class="input" id="f-notes" name="notes" rows="3" maxlength="300" placeholder="墊底費、顧問電話、自動轉賬戶口等"></textarea>
+      <span class="err"></span>
+    </div>
+
+    <div class="form-tip">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2" stroke-linecap="round"/></svg>
+      <span>儲存後資料只會留在這部裝置；記得定期匯出備份。</span>
+    </div>
+
+    <button class="danger-link hidden" id="sheetDelete" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M9.5 7V5.5h5V7"/><path d="M6.5 7l.8 12.2a1.8 1.8 0 0 0 1.8 1.8h5.8a1.8 1.8 0 0 0 1.8-1.8L17.5 7"/><path d="M10.5 11v6M13.5 11v6"/></svg>
+      刪除此保單
+    </button>
+  </form>
+</section>
+
+<!-- ===== 確認對話框 ===== -->
+<div class="dialog-wrap" id="dialogWrap" role="alertdialog" aria-modal="true" aria-labelledby="dlgTitle" aria-describedby="dlgMsg">
+  <div class="dialog">
+    <div class="dialog-body">
+      <h3 id="dlgTitle">確認</h3>
+      <p id="dlgMsg"></p>
+    </div>
+    <div class="dialog-actions">
+      <button id="dlgCancel" type="button">取消</button>
+      <button id="dlgOk" type="button" class="danger">確定</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 常數 ===== */
+  var STORE_KEY = "policyVault.v1";
+  var CATEGORIES = [
+    { key:"medical",  label:"醫療保險" },
+    { key:"critical", label:"危疾保險" },
+    { key:"life",     label:"人壽保險" },
+    { key:"accident", label:"意外保險" },
+    { key:"saving",   label:"儲蓄/年金" },
+    { key:"other",    label:"其他" }
+  ];
+  var CAT_LABEL = {};
+  CATEGORIES.forEach(function(c){ CAT_LABEL[c.key] = c.label; });
+
+  var COMPANIES = [
+    { key:"aia",   label:"友邦 AIA",            aliases:["aia","友邦"],         products:["尊裕自願醫保","盈御多元貨幣計劃","愛伴航危疾","加裕智倍保"] },
+    { key:"pru",   label:"保誠 Prudential",     aliases:["prudential","保誠"],  products:["尊尚醫療","雋升儲蓄","危疾加護保"] },
+    { key:"manu",  label:"宏利 Manulife",       aliases:["manulife","宏利"],    products:["晉逸自願醫保","活耀人生危疾","豐譽傳承"] },
+    { key:"axa",   label:"安盛 AXA",            aliases:["axa","安盛"],         products:["智尊守慧醫療","摯匯儲蓄","愛唯守危疾"] },
+    { key:"sun",   label:"永明 Sun Life",       aliases:["sun life","永明"],    products:["萬年青儲蓄","港稱心醫療","泰然安心保"] },
+    { key:"fwd",   label:"富衛 FWD",            aliases:["fwd","富衛"],         products:["尊衛您醫療","盈聚天下","危疾應援保"] },
+    { key:"hsbc",  label:"滙豐保險 HSBC Life",  aliases:["hsbc","滙豐","匯豐"], products:["尚駿醫療保障","滙達儲蓄計劃","守護一生危疾"] },
+    { key:"boc",   label:"中銀人壽 BOC Life",   aliases:["boc","中銀"],         products:["守護摯寶醫療","目標五年儲蓄","摯愛危疾"] },
+    { key:"other", label:"其他（自訂輸入）",     aliases:[],                     products:[] }
+  ];
+  var CUSTOM_OPT = "__custom";
+  var MULTIPLIER = { "年繳":1, "半年繳":2, "季繳":4, "月繳":12, "躉繳":0 };
+
+  /* ===== 狀態 ===== */
+  var state = { policies:[], search:"", cat:"all", insured:"all", status:"active" };
+  var editingId = null;
+  var isDirty = false;
+  var storageOK = true;
+  var dialogResolve = null;
+  var toastTimer = null;
+
+  /* ===== DOM ===== */
+  var $ = function(id){ return document.getElementById(id); };
+  var listEl = $("list");
+  var searchInput = $("searchInput");
+  var clearSearchBtn = $("clearSearch");
+  var insuredFilter = $("insuredFilter");
+  var catChips = $("catChips");
+  var statusFilter = $("statusFilter");
+  var statusSeg = $("statusSeg");
+  var form = $("policyForm");
+  var sheet = $("sheet");
+  var overlay = $("overlay");
+  var sheetTitle = $("sheetTitle");
+  var toastEl = $("toast");
+  var dialogWrap = $("dialogWrap");
+  var fileInput = $("fileInput");
+  var companySel = $("f-company");
+  var companyCustom = $("f-companyCustom");
+  var productSel = $("f-product");
+  var productWrap = $("productWrap");
+  var nameCustom = $("f-name");
+  var sheetDelete = $("sheetDelete");
+  var paidOffEl = $("f-paidOff");
+  var currencySel = $("f-currency");
+  var currencyCustom = $("f-currencyCustom");
+  var currencyField = $("currencyField");
+  var dateReq = $("dateReq");
+  var dateField = form.querySelector('.field[data-field="nextPaymentDate"]');
+
+  /* ===== 工具 ===== */
+  function uid(){ return "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+  function esc(str){
+    return String(str == null ? "" : str).replace(/[&<>"']/g, function(c){
+      return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c];
+    });
+  }
+  var nf0 = new Intl.NumberFormat("zh-HK", { maximumFractionDigits:0 });
+  var nf2 = new Intl.NumberFormat("zh-HK", { minimumFractionDigits:2, maximumFractionDigits:2 });
+  var CUR_SYMBOL = { HKD:"HK$", USD:"US$", CNY:"¥" };
+  function curLabel(code){
+    var c = String(code || "HKD").trim();
+    return CUR_SYMBOL[c] || c || "HK$";
+  }
+  function isHKD(code){ return !code || String(code).toUpperCase() === "HKD"; }
+  function amountText(n, code){
+    var v = Number(n) || 0;
+    var num = (Math.abs(v - Math.round(v)) < 0.005 ? nf0.format(v) : nf2.format(v));
+    var sym = curLabel(code);
+    return (sym.length > 3 ? sym + " " : sym) + num;
+  }
+  function money(n){
+    var v = Number(n) || 0;
+    return "HK$" + (Math.abs(v - Math.round(v)) < 0.005 ? nf0.format(v) : nf2.format(v));
+  }
+  function todayDate(){ var d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+  function toISO(d){
+    var m = d.getMonth() + 1, day = d.getDate();
+    return d.getFullYear() + "-" + (m < 10 ? "0" + m : m) + "-" + (day < 10 ? "0" + day : day);
+  }
+  function parseDate(str){
+    if(!str) return null;
+    var parts = String(str).split("-");
+    if(parts.length !== 3) return null;
+    var y = Number(parts[0]), m = Number(parts[1]), d = Number(parts[2]);
+    if(!y || !m || !d) return null;
+    var date = new Date(y, m - 1, d);
+    return isNaN(date.getTime()) ? null : date;
+  }
+  function daysUntil(str){
+    var t = parseDate(str);
+    if(!t) return NaN;
+    return Math.round((t.getTime() - todayDate().getTime()) / 86400000);
+  }
+  function formatDate(str){
+    var d = parseDate(str);
+    if(!d) return "未設定";
+    var m = d.getMonth() + 1, day = d.getDate();
+    return d.getFullYear() + "/" + (m < 10 ? "0" + m : m) + "/" + (day < 10 ? "0" + day : day);
+  }
+  function annualPremium(p){
+    var mul = MULTIPLIER.hasOwnProperty(p.cycle) ? MULTIPLIER[p.cycle] : 1;
+    return (Number(p.premium) || 0) * mul;
+  }
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2300);
+  }
+  function getCompany(key){
+    for(var i = 0; i < COMPANIES.length; i++){
+      if(COMPANIES[i].key === key) return COMPANIES[i];
+    }
+    return null;
+  }
+  function resolveCompany(str){
+    var s = String(str || "").trim();
+    if(!s) return { key:"", custom:"" };
+    for(var i = 0; i < COMPANIES.length; i++){
+      var c = COMPANIES[i];
+      if(c.key === "other") continue;
+      if(c.label === s) return { key:c.key, custom:"" };
+      for(var j = 0; j < c.aliases.length; j++){
+        if(s.toLowerCase().indexOf(c.aliases[j].toLowerCase()) !== -1) return { key:c.key, custom:"" };
+      }
+    }
+    return { key:"other", custom:s };
+  }
+
+  /* ===== 儲存 ===== */
+  function readStore(){
+    try{
+      var raw = localStorage.getItem(STORE_KEY);
+      if(!raw) return null;
+      var data = JSON.parse(raw);
+      if(Array.isArray(data)) return data;
+      if(data && Array.isArray(data.policies)) return data.policies;
+      return null;
+    }catch(e){ storageOK = false; return null; }
+  }
+  function writeStore(){
+    try{
+      localStorage.setItem(STORE_KEY, JSON.stringify({
+        version: 2,
+        updatedAt: new Date().toISOString(),
+        policies: state.policies
+      }));
+      storageOK = true;
+    }catch(e){
+      storageOK = false;
+      showToast("儲存失敗，請檢查瀏覽器儲存空間");
+    }
+  }
+
+  /* ===== 資料正規化 ===== */
+  function normalizeCurrency(code){
+    var c = String(code || "").trim();
+    if(!c) return "HKD";
+    var up = c.toUpperCase();
+    if(up === "HKD" || up === "USD" || up === "CNY" || up === "RMB") return up === "RMB" ? "CNY" : up;
+    return c.slice(0, 12);
+  }
+  function normalizePolicy(raw){
+    if(!raw || typeof raw !== "object") return null;
+    var name = String(raw.name || "").trim();
+    if(!name) return null;
+    var cat = CAT_LABEL[raw.category] ? raw.category : "other";
+    var cycle = MULTIPLIER.hasOwnProperty(raw.cycle) ? raw.cycle : "年繳";
+    return {
+      id: raw.id ? String(raw.id) : uid(),
+      status: raw.status === "done" ? "done" : "active",
+      name: name,
+      company: String(raw.company || "").trim(),
+      policyNo: String(raw.policyNo || "").trim(),
+      category: cat,
+      insured: String(raw.insured || "").trim() || "本人",
+      beneficiary: String(raw.beneficiary || "").trim(),
+      coverage: String(raw.coverage || "").trim(),
+      nextPaymentDate: String(raw.nextPaymentDate || "").trim(),
+      premium: Number(raw.premium) || 0,
+      currency: normalizeCurrency(raw.currency),
+      cycle: cycle,
+      notes: String(raw.notes || "").trim(),
+      createdAt: raw.createdAt || new Date().toISOString(),
+      updatedAt: raw.updatedAt || new Date().toISOString()
+    };
+  }
+
+  function seedPolicy(){
+    var d = todayDate();
+    d.setDate(d.getDate() + 18);
+    return {
+      id: uid(),
+      status: "active",
+      name: "尊裕自願醫保",
+      company: "友邦 AIA",
+      policyNo: "AIA-MED-08812",
+      category: "medical",
+      insured: "本人",
+      beneficiary: "配偶",
+      coverage: "每年 HK$1,000,000（實報實銷）",
+      nextPaymentDate: toISO(d),
+      premium: 1280,
+      currency: "HKD",
+      cycle: "月繳",
+      notes: "墊底費 HK$8,000；顧問 Alan 9123 4567；自動轉賬：滙豐 ****6688",
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    };
+  }
+
+  function initData(){
+    var stored = readStore();
+    if(stored === null){
+      state.policies = [seedPolicy()];
+      writeStore();
+    }else{
+      state.policies = stored.map(normalizePolicy).filter(Boolean);
+    }
+  }
+
+  /* ===== 公司／保單名稱 二級連動 ===== */
+  function buildCompanyOptions(){
+    var html = '<option value="">請選擇保險公司</option>';
+    COMPANIES.forEach(function(c){
+      html += '<option value="' + esc(c.key) + '">' + esc(c.label) + "</option>";
+    });
+    companySel.innerHTML = html;
+  }
+
+  function buildProducts(key, wantedName){
+    var company = getCompany(key);
+    if(!key || !company || company.key === "other" || company.products.length === 0){
+      productWrap.classList.add("hidden");
+      nameCustom.classList.remove("hidden");
+      nameCustom.value = wantedName || "";
+      return;
+    }
+
+    productWrap.classList.remove("hidden");
+    var html = "";
+    company.products.forEach(function(p){
+      html += '<option value="' + esc(p) + '">' + esc(p) + "</option>";
+    });
+    html += '<option value="' + CUSTOM_OPT + '">其他 / 自訂保單名稱</option>';
+    productSel.innerHTML = html;
+
+    var typed = (typeof wantedName === "string") ? wantedName.trim() : "";
+    if(typed && company.products.indexOf(typed) !== -1){
+      productSel.value = typed;
+      nameCustom.value = "";
+      nameCustom.classList.add("hidden");
+    }else if(typed){
+      productSel.value = CUSTOM_OPT;
+      nameCustom.value = typed;
+      nameCustom.classList.remove("hidden");
+    }else{
+      productSel.selectedIndex = 0;
+      nameCustom.value = "";
+      nameCustom.classList.add("hidden");
+    }
+  }
+
+  function setCompanyUI(key, customCompany, productName){
+    companySel.value = key || "";
+    var isOther = key === "other";
+    companyCustom.classList.toggle("hidden", !isOther);
+    companyCustom.value = isOther ? (customCompany || "") : "";
+    if(isOther || !key){
+      productWrap.classList.add("hidden");
+      nameCustom.classList.remove("hidden");
+      nameCustom.value = productName || "";
+    }else{
+      buildProducts(key, productName || "");
+    }
+  }
+
+  function getNameValue(){
+    if(!nameCustom.classList.contains("hidden")) return nameCustom.value.trim();
+    if(productSel.value === CUSTOM_OPT) return nameCustom.value.trim();
+    return productSel.value;
+  }
+
+  function getCompanyValue(){
+    if(companySel.value === "other") return companyCustom.value.trim();
+    var c = getCompany(companySel.value);
+    return c ? c.label : "";
+  }
+
+  /* ===== 渲染：儀表板（只計保障中）===== */
+  function renderStats(){
+    var active = state.policies.filter(function(p){ return p.status !== "done"; });
+    var doneCount = state.policies.length - active.length;
+    var annual = 0, foreign = {};
+    active.forEach(function(p){
+      var amt = annualPremium(p);
+      if(isHKD(p.currency)) annual += amt;
+      else if(amt > 0){
+        var k = normalizeCurrency(p.currency);
+        foreign[k] = (foreign[k] || 0) + amt;
+      }
+    });
+    var soon = 0, overdue = 0;
+    active.forEach(function(p){
+      var d = daysUntil(p.nextPaymentDate);
+      if(isNaN(d)) return;
+      if(d < 0) overdue++;
+      if(d <= 30) soon++;
+    });
+
+    var fk = Object.keys(foreign);
+    var mainHTML;
+    var foreignText = "";
+    if(annual === 0 && fk.length === 1){
+      mainHTML = amountText(foreign[fk[0]], fk[0]);
+    }else{
+      mainHTML = money(annual);
+      if(fk.length){
+        foreignText = "另有 " + fk.map(function(k){ return amountText(foreign[k], k); }).join("、") + "（未折算）";
+      }
+    }
+    $("statAnnual").textContent = mainHTML;
+    $("statForeign").textContent = foreignText;
+    $("statCount").textContent = active.length;
+    $("statSoon").textContent = soon;
+    $("statSoonSub").textContent = overdue > 0 ? ("含已逾期 " + overdue + " 張") : "未來 30 天內";
+    $("statSoonCard").classList.toggle("alert", soon > 0);
+    $("statCountSub").textContent = doneCount > 0 ? ("另有 " + doneCount + " 張已完成") : "目前保障中的保單";
+    $("headerSub").textContent = "共 " + state.policies.length + " 張保單 · 資料存於本機" + (storageOK ? "" : "（儲存受限）");
+
+    var sp = document.getElementById("speech");
+    if(sp){
+      if(state.policies.length === 0){
+        sp.textContent = "喵～先撳右下角「新增保單」，記低第一張啦！";
+      }else if(overdue > 0){
+        sp.textContent = "喵…有 " + overdue + " 張已過期未交，記得跟進呀！";
+      }else if(soon > 0){
+        sp.textContent = "喵～未來 30 日有 " + soon + " 張要交保費，預留定銀彈！";
+      }else{
+        sp.textContent = "喵～暫時冇急住交嘅保費，安心晒！";
+      }
+    }
+  }
+
+  /* ===== 渲染：受保人篩選 ===== */
+  function renderInsuredOptions(){
+    var names = [];
+    state.policies.forEach(function(p){
+      var n = (p.insured || "").trim();
+      if(n && names.indexOf(n) === -1) names.push(n);
+    });
+    names.sort(function(a, b){ return a.localeCompare(b, "zh-Hant"); });
+
+    var html = '<option value="all">所有受保人</option>';
+    names.forEach(function(n){ html += '<option value="' + esc(n) + '">' + esc(n) + "</option>"; });
+    insuredFilter.innerHTML = html;
+    if(state.insured !== "all" && names.indexOf(state.insured) === -1) state.insured = "all";
+    insuredFilter.value = state.insured;
+  }
+
+  /* ===== 渲染：列表 ===== */
+  function filteredPolicies(){
+    var q = state.search.trim().toLowerCase();
+    var list = state.policies.filter(function(p){
+      var st = p.status === "done" ? "done" : "active";
+      if(state.status !== "all" && st !== state.status) return false;
+      if(state.cat !== "all" && p.category !== state.cat) return false;
+      if(state.insured !== "all" && p.insured !== state.insured) return false;
+      if(!q) return true;
+      var hay = [p.name, p.company, p.policyNo, p.insured, p.beneficiary, p.coverage, p.notes].join(" ").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+    list.sort(function(a, b){
+      var sa = a.status === "done" ? 1 : 0;
+      var sb = b.status === "done" ? 1 : 0;
+      if(sa !== sb) return sa - sb;
+      var da = a.nextPaymentDate || "9999-12-31";
+      var db = b.nextPaymentDate || "9999-12-31";
+      return da.localeCompare(db);
+    });
+    return list;
+  }
+
+  function dueBadge(p){
+    var d = daysUntil(p.nextPaymentDate);
+    if(isNaN(d)) return { cls:"paid", text:"一筆付清", warn:false };
+    if(d < 0) return { cls:"warn", text:"已逾期 " + (-d) + " 天", warn:true };
+    if(d === 0) return { cls:"warn", text:"今日到期", warn:true };
+    if(d <= 30) return { cls:"warn", text:d + " 天後到期", warn:true };
+    return { cls:"", text:d + " 天後", warn:false };
+  }
+
+  function cardHTML(p){
+    var done = p.status === "done";
+    var badge = dueBadge(p);
+    var tagLabel = CAT_LABEL[p.category] || "其他";
+    var sub = esc(p.company || "未填公司");
+    if(p.policyNo) sub += " · 保單號 " + esc(p.policyNo);
+
+    var cells = "";
+    cells += '<div class="cell"><span class="cell-k">受保人</span><span class="cell-v">' + esc(p.insured) + "</span></div>";
+    cells += '<div class="cell"><span class="cell-k">受益人</span><span class="cell-v">' + esc(p.beneficiary || "—") + "</span></div>";
+    cells += '<div class="cell wide"><span class="cell-k">保額 / 保障上限</span><span class="cell-v">' + esc(p.coverage || "—") + "</span></div>";
+
+    var noteHTML = p.notes
+      ? '<div class="card-note"><span class="note-k">備註</span><span class="note-v">' + esc(p.notes) + "</span></div>"
+      : "";
+
+    var headBadge = done
+      ? '<span class="badge stamp">已完成</span>'
+      : '<span class="badge ' + badge.cls + '">' + esc(badge.text) + "</span>";
+
+    var calendarIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17" stroke-linecap="round"/></svg>';
+    var paidIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.4"/><path d="m8.3 12.2 2.6 2.6 4.8-5.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    var noDate = !p.nextPaymentDate;
+    var dueHTML;
+    if(done){
+      dueHTML = '<div class="card-due">' + calendarIcon + "<span>" + (noDate ? "保障已完成 · 一筆付清" : "保障已完成 · 原到期 " + esc(formatDate(p.nextPaymentDate))) + "</span></div>";
+    }else if(noDate){
+      dueHTML = '<div class="card-due paid">' + paidIcon + "<span>已一筆付清 · 無須再繳</span></div>";
+    }else{
+      dueHTML = '<div class="card-due' + (badge.warn ? " warn" : "") + '">' + calendarIcon + "<span>下次繳費 " + esc(formatDate(p.nextPaymentDate)) + "</span></div>";
+    }
+
+    return '' +
+      '<article class="card' + (done ? " done" : "") + '" data-id="' + esc(p.id) + '">' +
+        '<div class="card-head">' +
+          '<span class="tag" data-cat="' + esc(p.category) + '">' + esc(tagLabel) + "</span>" +
+          headBadge +
+        "</div>" +
+        '<h3 class="card-title">' + esc(p.name) + "</h3>" +
+        '<p class="card-sub">' + sub + "</p>" +
+        '<div class="card-grid">' + cells + "</div>" +
+        noteHTML +
+        dueHTML +
+        '<div class="card-foot">' +
+          '<div class="amount"><b>' + esc(amountText(p.premium, p.currency)) + "</b><span>／" + esc(p.cycle) + "</span></div>" +
+          '<div class="card-actions">' +
+            '<button class="act-btn ' + (done ? "" : "ghost") + '" type="button" data-act="toggle" aria-label="' + (done ? "恢復為保障中" : "標記為已完成") + '">' + (done ? "恢復" : "完成") + "</button>" +
+            '<button class="act-btn" type="button" data-act="edit" aria-label="編輯保單">編輯</button>' +
+            '<button class="act-btn del" type="button" data-act="delete" aria-label="刪除保單">刪除</button>' +
+          "</div>" +
+        "</div>" +
+      "</article>";
+  }
+
+  var SLEEPY_SVG = '<svg class="sleepy" viewBox="0 0 210 138" aria-hidden="true">'
+    + '<defs>'
+      + '<linearGradient id="sgFur" x1=".2" y1="0" x2=".8" y2="1">'
+        + '<stop offset="0%" stop-color="#FDE7C0"/><stop offset="55%" stop-color="#F2CB88"/><stop offset="100%" stop-color="#DEA65A"/>'
+      + '</linearGradient>'
+      + '<linearGradient id="sgLight" x1="0" y1="0" x2="0" y2="1">'
+        + '<stop offset="0%" stop-color="#FFF9EC"/><stop offset="100%" stop-color="#FBE7C6"/>'
+      + '</linearGradient>'
+    + '</defs>'
+    + '<ellipse cx="104" cy="122" rx="70" ry="8" fill="#E9F1EF"/>'
+    + '<path d="M42 118c0-30 26-50 62-50s62 20 62 50z" fill="url(#sgFur)" stroke="#D69C4E" stroke-width="2.6" stroke-linejoin="round"/>'
+    + '<path d="M162 116c16 1 22-13 13-25" fill="none" stroke="#E9BE7C" stroke-width="11" stroke-linecap="round"/>'
+    + '<circle cx="84" cy="82" r="31" fill="url(#sgFur)" stroke="#D69C4E" stroke-width="2.6"/>'
+    + '<path d="M62 57 56 34l22 14z" fill="url(#sgFur)" stroke="#D69C4E" stroke-width="2.4" stroke-linejoin="round"/>'
+    + '<path d="M65 53 63 41l12 7z" fill="#F5A9C0"/>'
+    + '<path d="M106 57 112 34 90 48z" fill="url(#sgFur)" stroke="#D69C4E" stroke-width="2.4" stroke-linejoin="round"/>'
+    + '<path d="M103 53 105 41l-12 7z" fill="#F5A9C0"/>'
+    + '<path d="M84 56v9M75 59l3 8M93 59l-3 8" stroke="#C98B3E" stroke-width="3" stroke-linecap="round" opacity=".8"/>'
+    + '<path d="M68 84q7 6 14 0" fill="none" stroke="#4A3218" stroke-width="2.8" stroke-linecap="round"/>'
+    + '<path d="M92 84q7 6 14 0" fill="none" stroke="#4A3218" stroke-width="2.8" stroke-linecap="round"/>'
+    + '<ellipse cx="61" cy="92" rx="6" ry="3.8" fill="#F7A8C0" opacity=".6"/>'
+    + '<ellipse cx="108" cy="92" rx="6" ry="3.8" fill="#F7A8C0" opacity=".6"/>'
+    + '<path d="M84 93l-3.6 2.6h7.2z" fill="#EF7C9A"/>'
+    + '<path d="M84 95.6v2.6M84 98.2q-4 3-7.2.2M84 98.2q4 3 7.2.2" fill="none" stroke="#4A3218" stroke-width="1.7" stroke-linecap="round"/>'
+    + '<path d="M53 88H43M53 94l-9 3M115 88h10M115 94l9 3" stroke="#E7C99A" stroke-width="2" stroke-linecap="round"/>'
+    + '<ellipse cx="66" cy="112" rx="11" ry="8" fill="url(#sgLight)" stroke="#DDA95C" stroke-width="2"/>'
+    + '<ellipse cx="96" cy="112" rx="11" ry="8" fill="url(#sgLight)" stroke="#DDA95C" stroke-width="2"/>'
+    + '<circle cx="162" cy="103" r="17" fill="#FBCFE8" stroke="#F472B6" stroke-width="2.2"/>'
+    + '<path d="M150 95c9 3 15 9 17 17M156 90c8 5 12 12 13 20M166 90c5 6 7 13 6 20" fill="none" stroke="#F9A8D4" stroke-width="1.8" stroke-linecap="round"/>'
+    + '<path d="M176 116c6 4 10 0 9-6" fill="none" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>'
+    + '<text x="126" y="52" font-size="15" font-weight="800" fill="#8FB0AA" opacity=".8" font-family="Arial,sans-serif">z</text>'
+    + '<text x="141" y="38" font-size="19" font-weight="800" fill="#8FB0AA" opacity=".65" font-family="Arial,sans-serif">z</text>'
+    + '<text x="157" y="24" font-size="23" font-weight="800" fill="#8FB0AA" opacity=".5" font-family="Arial,sans-serif">Z</text>'
+  + '</svg>';
+
+  function emptyHTML(){
+    if(state.policies.length === 0){
+      return '<div class="empty">' +
+        SLEEPY_SVG +
+        "<h3>還沒有保單資料</h3>" +
+        "<p>撳右下角「新增保單」，<br>記低第一張，喵幫你睇住到期日同保費。</p>" +
+        '<button class="btn-primary" type="button" data-act="add">新增第一張保單</button>' +
+      "</div>";
+    }
+    if(state.status === "done"){
+      return '<div class="empty">' +
+        SLEEPY_SVG +
+        "<h3>沒有已完成的保單</h3>" +
+        "<p>已供滿或已期滿的保單，<br>可在卡片上按「完成」歸檔。</p>" +
+      "</div>";
+    }
+    return '<div class="empty">' +
+      SLEEPY_SVG +
+      "<h3>找不到符合的保單</h3>" +
+      "<p>試試其他關鍵字，或切換險種類別、受保人與狀態。</p>" +
+    "</div>";
+  }
+
+  function renderList(){
+    var list = filteredPolicies();
+    $("listCount").textContent = "共 " + list.length + " 張";
+
+    if(list.length === 0){
+      listEl.innerHTML = emptyHTML();
+      return;
+    }
+
+    if(state.status === "all"){
+      var act = list.filter(function(p){ return p.status !== "done"; });
+      var done = list.filter(function(p){ return p.status === "done"; });
+      var html = "";
+      if(act.length) html += '<div class="group-label">保障中 · ' + act.length + " 張</div>" + act.map(cardHTML).join("");
+      if(done.length) html += '<div class="group-label">已完成 · ' + done.length + " 張</div>" + done.map(cardHTML).join("");
+      listEl.innerHTML = html;
+      return;
+    }
+    listEl.innerHTML = list.map(cardHTML).join("");
+  }
+
+  function renderAll(){
+    renderStats();
+    renderInsuredOptions();
+    renderList();
+  }
+
+  /* ===== 抽屜 ===== */
+  function lockBody(){ document.documentElement.classList.add("lock"); }
+  function unlockBody(){ document.documentElement.classList.remove("lock"); }
+  function clearErrors(){
+    Array.prototype.forEach.call(form.querySelectorAll(".field.invalid"), function(el){
+      el.classList.remove("invalid");
+    });
+  }
+
+  function setFormStatus(status){
+    var value = status === "done" ? "done" : "active";
+    $("f-status").value = value;
+    Array.prototype.forEach.call(statusSeg.querySelectorAll("button"), function(btn){
+      var on = btn.dataset.status === value;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
+  function fillForm(p){
+    form.reset();
+    clearErrors();
+    setFormStatus(p.status);
+    var r = resolveCompany(p.company);
+    setCompanyUI(r.key, r.custom, p.name);
+    $("f-policyNo").value = p.policyNo || "";
+    $("f-category").value = p.category || "medical";
+    $("f-insured").value = p.insured || "";
+    $("f-beneficiary").value = p.beneficiary || "";
+    $("f-coverage").value = p.coverage || "";
+    $("f-date").value = p.nextPaymentDate || nextDefaultDate();
+    setPaidOff(!p.nextPaymentDate);
+    $("f-premium").value = (p.premium === 0 || p.premium) ? String(p.premium) : "";
+    setCurrencyUI(normalizeCurrency(p.currency));
+    $("f-cycle").value = p.cycle || "年繳";
+    $("f-notes").value = p.notes || "";
+  }
+
+  function nextDefaultDate(){
+    var d = todayDate();
+    d.setMonth(d.getMonth() + 1);
+    return toISO(d);
+  }
+
+  function resetForm(){
+    form.reset();
+    clearErrors();
+    setFormStatus("active");
+    setCompanyUI("", "", "");
+    $("f-category").value = "medical";
+    $("f-cycle").value = "年繳";
+    $("f-date").value = nextDefaultDate();
+    setPaidOff(false);
+    setCurrencyUI("HKD");
+  }
+
+  function openSheet(id){
+    editingId = id || null;
+    if(editingId){
+      var p = state.policies.filter(function(x){ return x.id === editingId; })[0];
+      if(!p) return;
+      sheetTitle.textContent = "編輯保單";
+      fillForm(p);
+    }else{
+      sheetTitle.textContent = "新增保單";
+      resetForm();
+    }
+    sheetDelete.classList.toggle("hidden", !editingId);
+    isDirty = false;
+    lockBody();
+    overlay.classList.add("show");
+    sheet.classList.add("open");
+    sheet.setAttribute("aria-hidden", "false");
+    syncViewport();
+  }
+
+  function closeSheet(force){
+    if(!force && isDirty){
+      askConfirm({
+        title: "放棄未儲存的變更？",
+        msg: "剛剛填寫的內容將不會被儲存。",
+        okText: "放棄",
+        cancelText: "繼續編輯",
+        danger: true
+      }).then(function(ok){ if(ok) closeSheet(true); });
+      return;
+    }
+    sheet.classList.remove("open");
+    sheet.setAttribute("aria-hidden", "true");
+    overlay.classList.remove("show");
+    sheet.style.height = "";
+    unlockBody();
+    editingId = null;
+    isDirty = false;
+    if(document.activeElement && document.activeElement.blur) document.activeElement.blur();
+  }
+
+  /* ===== 表單驗證與儲存 ===== */
+  function setCurrencyUI(code){
+    var known = CUR_SYMBOL.hasOwnProperty(code);
+    if(known){
+      currencySel.value = code;
+      currencyCustom.value = "";
+      currencyField.classList.add("hidden");
+    }else{
+      currencySel.value = "__custom";
+      currencyCustom.value = code || "";
+      currencyField.classList.remove("hidden");
+    }
+    setInvalid("currency", false);
+  }
+
+  function setPaidOff(on){
+    paidOffEl.checked = !!on;
+    dateField.classList.toggle("date-off", !!on);
+    dateReq.style.display = on ? "none" : "";
+    if(on) setInvalid("nextPaymentDate", false);
+  }
+
+  function setInvalid(name, invalid){
+    var field = form.querySelector('.field[data-field="' + name + '"]');
+    if(field) field.classList.toggle("invalid", !!invalid);
+  }
+
+  function validate(){
+    var ok = true;
+    var firstBad = null;
+    function check(name, bad){
+      setInvalid(name, bad);
+      if(bad){
+        ok = false;
+        if(!firstBad) firstBad = form.querySelector('.field[data-field="' + name + '"]');
+      }
+    }
+
+    var companyBad = !companySel.value || (companySel.value === "other" && !companyCustom.value.trim());
+    check("company", companyBad);
+    check("name", !getNameValue());
+    check("insured", !$("f-insured").value.trim());
+    check("nextPaymentDate", !paidOffEl.checked && !$("f-date").value);
+
+    check("currency", currencySel.value === "__custom" && !currencyCustom.value.trim());
+
+    var premiumRaw = $("f-premium").value.trim();
+    var premiumNum = Number(premiumRaw);
+    check("premium", premiumRaw === "" || isNaN(premiumNum) || premiumNum < 0);
+
+    if(!ok && firstBad){
+      firstBad.scrollIntoView({ block:"center", behavior:"smooth" });
+      var input = firstBad.querySelector("input:not(.hidden), select, textarea");
+      if(input) setTimeout(function(){ try{ input.focus({ preventScroll:true }); }catch(e){ input.focus(); } }, 260);
+    }
+    return ok;
+  }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    if(!validate()) return;
+
+    var now = new Date().toISOString();
+    var data = {
+      status: $("f-status").value === "done" ? "done" : "active",
+      name: getNameValue(),
+      company: getCompanyValue(),
+      policyNo: $("f-policyNo").value.trim(),
+      category: $("f-category").value,
+      insured: $("f-insured").value.trim(),
+      beneficiary: $("f-beneficiary").value.trim(),
+      coverage: $("f-coverage").value.trim(),
+      nextPaymentDate: paidOffEl.checked ? "" : $("f-date").value,
+      premium: Math.max(0, Number($("f-premium").value) || 0),
+      currency: currencySel.value === "__custom" ? currencyCustom.value.trim() : currencySel.value,
+      cycle: $("f-cycle").value,
+      notes: $("f-notes").value.trim(),
+      updatedAt: now
+    };
+
+    if(editingId){
+      state.policies = state.policies.map(function(p){
+        return p.id === editingId ? Object.assign({}, p, data) : p;
+      });
+      showToast("保單已更新");
+    }else{
+      data.id = uid();
+      data.createdAt = now;
+      state.policies.push(data);
+      showToast("保單已新增");
+    }
+
+    writeStore();
+    if(state.status !== "all" && state.status !== data.status){
+      setStatusFilter("all");
+    }
+    renderAll();
+    isDirty = false;
+    closeSheet(true);
+  });
+
+  form.addEventListener("input", function(e){
+    isDirty = true;
+    var field = e.target.closest(".field");
+    if(field && field.classList.contains("invalid")) field.classList.remove("invalid");
+  });
+  form.addEventListener("change", function(){ isDirty = true; });
+
+  statusSeg.addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-status]");
+    if(!btn) return;
+    setFormStatus(btn.dataset.status);
+    isDirty = true;
+  });
+
+  companySel.addEventListener("change", function(){
+    isDirty = true;
+    var key = companySel.value;
+    var isOther = key === "other";
+    companyCustom.classList.toggle("hidden", !isOther);
+    if(isOther) companyCustom.value = "";
+    var typedName = getNameValue();
+    if(isOther || !key){
+      productWrap.classList.add("hidden");
+      nameCustom.classList.remove("hidden");
+      nameCustom.value = typedName;
+    }else{
+      buildProducts(key, typedName);
+    }
+    setInvalid("company", false);
+    setInvalid("name", false);
+  });
+
+  currencySel.addEventListener("change", function(){
+    isDirty = true;
+    var custom = currencySel.value === "__custom";
+    currencyField.classList.toggle("hidden", !custom);
+    if(custom){
+      currencyCustom.value = "";
+      setTimeout(function(){ try{ currencyCustom.focus(); }catch(e){} }, 80);
+    }else{
+      currencyCustom.value = "";
+      setInvalid("currency", false);
+    }
+  });
+
+  paidOffEl.addEventListener("change", function(){
+    isDirty = true;
+    setPaidOff(paidOffEl.checked);
+    if(!paidOffEl.checked && !$("f-date").value){
+      $("f-date").value = nextDefaultDate();
+    }
+  });
+
+  $("f-cycle").addEventListener("change", function(){
+    if($("f-cycle").value === "躉繳" && !paidOffEl.checked){
+      setPaidOff(true);
+    }
+  });
+
+  productSel.addEventListener("change", function(){
+    isDirty = true;
+    var custom = productSel.value === CUSTOM_OPT;
+    nameCustom.classList.toggle("hidden", !custom);
+    nameCustom.value = "";
+    if(custom){
+      try{ nameCustom.focus({ preventScroll:true }); }catch(e){ nameCustom.focus(); }
+    }
+    setInvalid("name", false);
+  });
+
+  $("insuredQuick").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-insured]");
+    if(!btn) return;
+    $("f-insured").value = btn.dataset.insured;
+    setInvalid("insured", false);
+    isDirty = true;
+  });
+
+  /* ===== 狀態切換 / 刪除 ===== */
+  function toggleStatus(id){
+    var changed = null;
+    state.policies = state.policies.map(function(x){
+      if(x.id !== id) return x;
+      changed = Object.assign({}, x, {
+        status: x.status === "done" ? "active" : "done",
+        updatedAt: new Date().toISOString()
+      });
+      return changed;
+    });
+    if(!changed) return;
+    writeStore();
+    renderAll();
+    showToast(changed.status === "done" ? "已標記為「已完成」" : "已恢復為「保障中」");
+  }
+
+  function askDelete(id, after){
+    var p = state.policies.filter(function(x){ return x.id === id; })[0];
+    if(!p) return;
+    askConfirm({
+      title: "刪除這張保單？",
+      msg: "「" + p.name + "」將會被永久移除，此操作無法復原。",
+      okText: "刪除",
+      cancelText: "取消",
+      danger: true
+    }).then(function(ok){
+      if(!ok) return;
+      state.policies = state.policies.filter(function(x){ return x.id !== id; });
+      writeStore();
+      renderAll();
+      showToast("保單已刪除");
+      if(after) after();
+    });
+  }
+
+  /* ===== 對話框 ===== */
+  function askConfirm(opts){
+    $("dlgTitle").textContent = opts.title || "確認";
+    $("dlgMsg").textContent = opts.msg || "";
+    $("dlgOk").textContent = opts.okText || "確定";
+    $("dlgCancel").textContent = opts.cancelText || "取消";
+    $("dlgOk").classList.toggle("danger", !!opts.danger);
+    dialogWrap.classList.add("show");
+    return new Promise(function(resolve){ dialogResolve = resolve; });
+  }
+  function settleDialog(result){
+    dialogWrap.classList.remove("show");
+    if(dialogResolve){
+      var fn = dialogResolve;
+      dialogResolve = null;
+      fn(result);
+    }
+  }
+  $("dlgOk").addEventListener("click", function(){ settleDialog(true); });
+  $("dlgCancel").addEventListener("click", function(){ settleDialog(false); });
+  dialogWrap.addEventListener("click", function(e){ if(e.target === dialogWrap) settleDialog(false); });
+
+  /* ===== 匯出 / 匯入 ===== */
+  function exportBackup(){
+    var payload = { app:"保單管家", version:2, exportedAt:new Date().toISOString(), policies:state.policies };
+    var text = JSON.stringify(payload, null, 2);
+    var d = new Date();
+    var stamp = d.getFullYear() + ("0" + (d.getMonth() + 1)).slice(-2) + ("0" + d.getDate()).slice(-2);
+    var filename = "保單備份_" + stamp + ".json";
+
+    try{
+      var blob = new Blob([text], { type:"application/json" });
+      if(window.File && navigator.canShare){
+        var file = new File([blob], filename, { type:"application/json" });
+        if(navigator.canShare({ files:[file] })){
+          navigator.share({ files:[file], title:"保單備份" }).then(function(){
+            showToast("已開啟分享，可存到「檔案」");
+          }).catch(function(err){
+            if(err && err.name === "AbortError") return;
+            downloadBlob(blob, filename);
+          });
+          return;
+        }
+      }
+      downloadBlob(blob, filename);
+    }catch(e){ showToast("匯出失敗，請再試一次"); }
+  }
+
+  function downloadBlob(blob, filename){
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 5000);
+    showToast("備份檔已產生，請選擇「儲存到檔案」");
+  }
+
+  function handleImportFile(file){
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(){
+      var incoming = null;
+      try{
+        var data = JSON.parse(String(reader.result));
+        if(Array.isArray(data)) incoming = data;
+        else if(data && Array.isArray(data.policies)) incoming = data.policies;
+      }catch(e){ showToast("檔案格式不正確，無法匯入"); return; }
+      if(!incoming){ showToast("找不到保單資料"); return; }
+      var cleaned = incoming.map(normalizePolicy).filter(Boolean);
+      if(cleaned.length === 0){ showToast("檔案內沒有可用的保單"); return; }
+      function mergeIn(){
+        var map = {};
+        state.policies.forEach(function(p){ map[p.id] = p; });
+        cleaned.forEach(function(p){ map[p.id] = p; });
+        state.policies = Object.keys(map).map(function(k){ return map[k]; });
+        writeStore();
+        setStatusFilter("all");
+        renderAll();
+      }
+      if(state.policies.length === 0){
+        mergeIn();
+        showToast("已還原 " + cleaned.length + " 張保單");
+        return;
+      }
+      askConfirm({
+        title: "匯入 " + cleaned.length + " 張保單？",
+        msg: "相同保單編號的紀錄會被備份檔覆蓋，其他現有保單會保留。",
+        okText: "匯入",
+        cancelText: "取消",
+        danger: false
+      }).then(function(ok){
+        if(!ok) return;
+        mergeIn();
+        showToast("已匯入 " + cleaned.length + " 張保單");
+      });
+    };
+    reader.onerror = function(){ showToast("讀取檔案失敗"); };
+    reader.readAsText(file);
+  }
+
+  /* ===== 事件綁定 ===== */
+  $("addBtn").addEventListener("click", function(){ openSheet(null); });
+
+  /* 在 Safari / App 內建瀏覽器開啟時，底部工具列會蓋住懸浮按鈕，先把「＋」往上移 */
+  (function(){
+    var standalone = (window.navigator.standalone === true) ||
+      (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+    if(!standalone) document.body.classList.add("in-browser");
+  })();
+  $("sheetCancel").addEventListener("click", function(){ closeSheet(false); });
+  sheetDelete.addEventListener("click", function(){
+    if(!editingId) return;
+    askDelete(editingId, function(){ closeSheet(true); });
+  });
+  overlay.addEventListener("click", function(){ closeSheet(false); });
+
+  listEl.addEventListener("click", function(e){
+    if(e.target.closest('[data-act="add"]')){ openSheet(null); return; }
+    var btn = e.target.closest("button[data-act]");
+    if(!btn) return;
+    var card = btn.closest(".card");
+    if(!card) return;
+    var id = card.dataset.id;
+    var act = btn.dataset.act;
+    if(act === "edit") openSheet(id);
+    else if(act === "delete") askDelete(id);
+    else if(act === "toggle") toggleStatus(id);
+  });
+
+  searchInput.addEventListener("input", function(){
+    state.search = searchInput.value;
+    clearSearchBtn.classList.toggle("show", !!state.search);
+    renderList();
+  });
+  clearSearchBtn.addEventListener("click", function(){
+    searchInput.value = "";
+    state.search = "";
+    clearSearchBtn.classList.remove("show");
+    renderList();
+    searchInput.focus();
+  });
+
+  catChips.addEventListener("click", function(e){
+    var chip = e.target.closest(".chip");
+    if(!chip) return;
+    state.cat = chip.dataset.cat;
+    Array.prototype.forEach.call(catChips.querySelectorAll(".chip"), function(c){
+      var on = c === chip;
+      c.classList.toggle("active", on);
+      c.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    chip.scrollIntoView({ block:"nearest", inline:"center", behavior:"smooth" });
+    renderList();
+  });
+
+  function setStatusFilter(value){
+    state.status = value;
+    Array.prototype.forEach.call(statusFilter.querySelectorAll("button"), function(b){
+      var on = b.dataset.status === value;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+  }
+
+  statusFilter.addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-status]");
+    if(!btn) return;
+    setStatusFilter(btn.dataset.status);
+    renderList();
+  });
+
+  insuredFilter.addEventListener("change", function(){
+    state.insured = insuredFilter.value;
+    renderList();
+  });
+
+  $("exportBtn").addEventListener("click", exportBackup);
+  $("importBtn").addEventListener("click", function(){ fileInput.click(); });
+  fileInput.addEventListener("change", function(e){
+    var file = e.target.files && e.target.files[0];
+    handleImportFile(file);
+    fileInput.value = "";
+  });
+
+  document.addEventListener("keydown", function(e){
+    if(e.key !== "Escape") return;
+    if(dialogWrap.classList.contains("show")){ settleDialog(false); return; }
+    if(sheet.classList.contains("open")) closeSheet(false);
+  });
+
+  /* ===== iOS 鍵盤 / 視窗高度 ===== */
+  var vv = window.visualViewport;
+  function syncViewport(){
+    if(!vv) return;
+    var kb = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+    if(sheet.classList.contains("open")){
+      if(kb > 80) sheet.style.height = Math.max(320, vv.height - 10) + "px";
+      else sheet.style.height = "";
+    }
+  }
+  if(vv){
+    vv.addEventListener("resize", syncViewport);
+    vv.addEventListener("scroll", syncViewport);
+  }
+
+  sheet.addEventListener("focusin", function(e){
+    var field = e.target.closest(".field");
+    if(!field) return;
+    setTimeout(function(){ field.scrollIntoView({ block:"center", behavior:"smooth" }); }, 320);
+  });
+
+  /* ===== 啟動 ===== */
+  buildCompanyOptions();
+  initData();
+  renderAll();
+  if(!storageOK) showToast("此瀏覽器限制了本機儲存，資料可能無法保留");
+})();
+</script>
+</body>
+</html>
